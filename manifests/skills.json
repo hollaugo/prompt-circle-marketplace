@@ -1,0 +1,96 @@
+{
+  "marketplace": "prompt-circle-marketplace",
+  "skills": [
+    {
+      "slug": "accounting-reconciliation",
+      "name": "Accounting Reconciliation",
+      "status": "published",
+      "source_path": "skills/accounting-reconciliation",
+      "package_path": "packages/accounting-reconciliation/accounting-reconciliation-skill.zip",
+      "sha256": "4a517268e318a1a067b36e0e006fc1826fd7fc593bc617f15efbed4ab9de5ccb",
+      "files": 6,
+      "version": "0.1.0"
+    },
+    {
+      "slug": "business-flow-diagrams",
+      "name": "Business Flow Diagrams",
+      "status": "published",
+      "source_path": "skills/business-flow-diagrams",
+      "package_path": "packages/business-flow-diagrams/business-flow-diagrams-skill.zip",
+      "sha256": "316f8ae9996b83d8f8ac3db5c1612f60fe0be29735bd31bfd1f289256fa8ef49",
+      "files": 4,
+      "version": "0.1.0"
+    },
+    {
+      "slug": "crm-inbound-orchestrator",
+      "name": "CRM Inbound Orchestrator",
+      "status": "published",
+      "source_path": "skills/crm-inbound-orchestrator",
+      "package_path": "packages/crm-inbound-orchestrator/crm-inbound-orchestrator-skill.zip",
+      "sha256": "c14edc72ab1606b0154f4cf0985a17dc391e8856b386d5cd4a813e0ffc14387b",
+      "files": 8
+    },
+    {
+      "slug": "mcp-app-builder",
+      "name": "MCP App Builder",
+      "status": "published",
+      "source_path": "skills/mcp-app-builder",
+      "package_path": "packages/mcp-app-builder/mcp-app-builder-skill.zip",
+      "sha256": "a978d92254508760f1ad9bb14cc418aedd45db428206ef59c10f94a421711944",
+      "files": 14,
+      "version": "0.1.0"
+    },
+    {
+      "slug": "openclaw-manager",
+      "name": "OpenClaw Manager",
+      "status": "published",
+      "source_path": "skills/openclaw-manager",
+      "package_path": "packages/openclaw-manager/openclaw-manager-skill.zip",
+      "sha256": "294ae7e49e09ad2af0b197417366340b2496708754b08e7efcabc440d15cadf4",
+      "files": 11,
+      "version": "0.2.0"
+    },
+    {
+      "slug": "shopify-pilot",
+      "name": "Shopify Pilot",
+      "status": "published",
+      "source_path": "skills/shopify-pilot",
+      "package_path": "packages/shopify-pilot/shopify-pilot-skill.zip",
+      "sha256": "7fb4e4b03344746e7d8104b33858610160f762470a6ea5df83bbe474c21d6b9f",
+      "files": 4,
+      "version": "0.1.0"
+    },
+    {
+      "slug": "website-manager",
+      "name": "Website Manager",
+      "status": "published",
+      "source_path": "skills/website-manager",
+      "package_path": "packages/website-manager/website-manager-skill.zip",
+      "sha256": "c2d9f7fc475ac95a748bb5b10c8cb11198ab0ba5cc95868a45978eac85ca09c3",
+      "files": 18,
+      "version": "0.3.5"
+    }
+  ],
+  "plugins": [
+    {
+      "slug": "chatgpt-apps-builder",
+      "name": "chatgpt-apps-builder",
+      "status": "published",
+      "source_path": "plugins/chatgpt-apps-builder",
+      "package_path": "packages/chatgpt-apps-builder/chatgpt-apps-builder-plugin.zip",
+      "sha256": "f2ee96e98ef3a6891db56897d115afad9f499e5910b828976e096a1a3f5b3ac0",
+      "files": 53,
+      "version": "1.1.0"
+    },
+    {
+      "slug": "mcp-builder",
+      "name": "mcp-builder",
+      "status": "published",
+      "source_path": "plugins/mcp-builder",
+      "package_path": "packages/mcp-builder/mcp-builder-plugin.zip",
+      "sha256": "00e66f2e97fb8cb6e3819833ff45035c313569da9b2666fb7526374250e6b410",
+      "files": 31,
+      "version": "1.0.0"
+    }
+  ]
+}
