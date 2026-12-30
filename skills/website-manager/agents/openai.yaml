@@ -1,4 +1,4 @@
 interface:
   display_name: "Website Builder and Manager"
   short_description: "Build or rebuild a website, then keep its pages, links and SEO up to date."
-  default_prompt: "Use $website-manager to build or rebuild my website, improve its SEO, check its links and keep it up to date. Ask before publishing, and use Notion only if I want to edit pages there."
+  default_prompt: "Use $website-manager to build or rebuild my website, improve its SEO, check its links and keep it up to date. Ask before publishing, and use Notion only if I want to write my blog or pages there."

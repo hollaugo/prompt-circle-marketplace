@@ -66,7 +66,7 @@
       "status": "published",
       "source_path": "skills/website-manager",
       "package_path": "packages/website-manager/website-manager-skill.zip",
-      "sha256": "c2eccaed303f2bbdd12e096f2a4b9b84867461befb8971daadd8529a62be172b",
+      "sha256": "51381e6489cde441d9f70663c687eafa107387acbc8009ed8b1d1da83dc33154",
       "files": 18,
       "version": "0.3.6"
     }
