@@ -14,7 +14,7 @@ SKILLS = {
     "mcp-app-builder": ("MCP App Builder", "0.1.0"),
     "openclaw-manager": ("OpenClaw Manager", "0.2.0"),
     "shopify-pilot": ("Shopify Pilot", "0.1.0"),
-    "website-manager": ("Website Manager", "0.3.5"),
+    "website-manager": ("Website Builder and Manager", "0.3.6"),
 }
 
 
