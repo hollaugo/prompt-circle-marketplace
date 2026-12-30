@@ -62,13 +62,13 @@
     },
     {
       "slug": "website-manager",
-      "name": "Website Manager",
+      "name": "Website Builder and Manager",
       "status": "published",
       "source_path": "skills/website-manager",
       "package_path": "packages/website-manager/website-manager-skill.zip",
-      "sha256": "c2d9f7fc475ac95a748bb5b10c8cb11198ab0ba5cc95868a45978eac85ca09c3",
+      "sha256": "51381e6489cde441d9f70663c687eafa107387acbc8009ed8b1d1da83dc33154",
       "files": 18,
-      "version": "0.3.5"
+      "version": "0.3.6"
     }
   ],
   "plugins": [

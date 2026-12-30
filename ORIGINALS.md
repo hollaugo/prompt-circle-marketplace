@@ -10,7 +10,7 @@ The standalone skills live in [skills](skills) and the Claude Code plugins live 
 - [MCP App Builder](skills/mcp-app-builder)
 - [OpenClaw Manager](skills/openclaw-manager)
 - [Shopify Pilot](skills/shopify-pilot)
-- [Website Manager](skills/website-manager)
+- [Website Builder and Manager](skills/website-manager)
 
 Use the complete folder, including any scripts, references and assets. The earlier Codex Skills path for MCP App Builder remains available for existing links.
 

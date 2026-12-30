@@ -1,6 +1,6 @@
 ---
 name: website-manager
-description: Create, recreate, redesign, publish, and operate websites managed from Notion, including blogs, CMS-driven sections, widgets, filtering/search interactions, SEO/AEO/GEO improvements, and lightweight deployment workflows. Use when a user wants one skill that can both build and manage a website over time, with OpenClaw-friendly automation but no hard dependency on OpenClaw-specific tooling.
+description: Build a new website or rebuild an existing one, then keep it running. Covers pages, blogs, menus, listings with search and filters, widgets, SEO/AEO/GEO, link checks, publishing and recurring upkeep. Use when a user wants to create, recreate, redesign, publish or maintain a whole website. Can also manage a blog and pages from Notion, if the user wants to write there. Notion is the default content editor and Netlify the default host, and both are optional. Works with OpenClaw automation but does not depend on it.
 homepage: https://docs.openclaw.ai/tools/skills
 metadata:
   {
@@ -55,7 +55,7 @@ runtime_metadata:
     - remote_deploys
 ---
 
-# Website Manager
+# Website Builder and Manager
 
 ## Overview
 
@@ -65,7 +65,7 @@ This skill is for:
 - rebuilding or redesigning an existing website
 - creating a new website starter
 - adding or refining pages, widgets, and blog/CMS features
-- managing content from Notion
+- managing a blog and other pages in Notion, when the user wants to write there
 - improving SEO, schema, internal linking, filtering, and discoverability
 - setting up lightweight publishing and recurring upkeep
 
